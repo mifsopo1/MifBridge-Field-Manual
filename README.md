@@ -2,13 +2,15 @@
 
 An end-to-end guide to building with AI agents in **Blender, Unreal Engine, Unity, Roblox Studio and UEFN**, using MifBridge and the free MifBlender add-on.
 
-**First edition, November 2026.**
+**First edition, November 2026. Updated November 29, 2026, for MifBridge 1.4.0.**
+
+This update adds what a long Blender build taught (building to reference images, faces in one plane, ray casts, roofs, look-dev) and a worked example of one task on an existing mod. It also marks Roblox Studio and Unity as coming in MifBridge 1.5: they are not in the 1.4.0 download.
 
 ## Download
 
 Get both files from the [latest release](../../releases/latest):
 
-- **`Building_Games_With_AI_Agents.pdf`**: the full book for people (881 pages).
+- **`Building_Games_With_AI_Agents.pdf`**: the full book for people (893 pages).
 - **`mifbridge_field_manual_ai.zip`**: the AI edition, plain Markdown in seven parts with `llms.txt` and `llms-full.txt`. It's made for agents to read and look things up cheaply: point your assistant at the part it needs instead of the whole book.
 
 ## What's inside
