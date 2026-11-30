@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img alt="Edition: updated for MifBridge 1.4.0" src="https://img.shields.io/badge/edition-MifBridge%201.4.0-7C4DEB?style=flat-square&labelColor=1a1038"></a>
-  <img alt="893 pages" src="https://img.shields.io/badge/pages-893-7C4DEB?style=flat-square&labelColor=1a1038">
+  <img alt="974 pages" src="https://img.shields.io/badge/pages-974-7C4DEB?style=flat-square&labelColor=1a1038">
   <img alt="PDF, EPUB and an AI edition" src="https://img.shields.io/badge/formats-PDF%20%7C%20EPUB%20%7C%20AI%20edition-7C4DEB?style=flat-square&labelColor=1a1038">
   <img alt="Free" src="https://img.shields.io/badge/price-free-7C4DEB?style=flat-square&labelColor=1a1038">
   <a href="LICENSE"><img alt="License: CC BY-NC-ND 4.0" src="https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-7C4DEB?style=flat-square&labelColor=1a1038"></a>
@@ -27,8 +27,8 @@ measured on.
 
 | | The MifBridge Field Manual |
 |---|---|
-| Edition | First edition, November 2026, updated November 29, 2026, for MifBridge 1.4.0 |
-| Length | 893 pages on screen, 837 in the print layout: 56 chapters in 7 parts, 3 appendices, 77 figures |
+| Edition | First edition, November 2026, second update, November 30, 2026, for MifBridge 1.4.0 and MifBlender 1.5.1 |
+| Length | 974 pages on screen, 919 in the print layout: 56 chapters in 7 parts, 3 appendices, 77 figures |
 | Editors | Unreal Engine, UEFN (preview), Blender (through the free MifBlender add-on) and Unity. Roblox Studio needs MifBridge 1.5, which is coming |
 | Formats | Screen PDF, print PDF, EPUB, and an AI edition in plain Markdown with `llms.txt` |
 | License | [CC BY-NC-ND 4.0](LICENSE): free to read and share unchanged with credit; not for sale, no edited versions |
@@ -42,10 +42,10 @@ All four files are on the [latest release](../../releases/latest):
 
 | File | What it is | Size |
 |---|---|---|
-| `Building_Games_With_AI_Agents.pdf` | The book to read on screen, dark pages, 893 pages | 27.6&nbsp;MB |
-| `Building_Games_With_AI_Agents_print.pdf` | The print layout, light pages, 837 pages | 25.8&nbsp;MB |
-| `Building_Games_With_AI_Agents.epub` | The EPUB, for e-readers | 9.9&nbsp;MB |
-| `mifbridge_field_manual_ai.zip` | The AI edition: the book as plain Markdown in seven parts, with `llms.txt` and `llms-full.txt`. Point your assistant at the part it needs instead of the whole book | 0.8&nbsp;MB |
+| `Building_Games_With_AI_Agents.pdf` | The book to read on screen, dark pages, 974 pages | 29.7&nbsp;MB |
+| `Building_Games_With_AI_Agents_print.pdf` | The print layout, light pages, 919 pages | 27.7&nbsp;MB |
+| `Building_Games_With_AI_Agents.epub` | The EPUB, for e-readers | 10.0&nbsp;MB |
+| `mifbridge_field_manual_ai.zip` | The AI edition: the book as plain Markdown in seven parts, with `llms.txt` and `llms-full.txt`. Point your assistant at the part it needs instead of the whole book | 1.0&nbsp;MB |
 
 The same book is free to download on [mifshowcase.store/docs](https://mifshowcase.store/docs#books).
 
@@ -53,19 +53,19 @@ The same book is free to download on [mifshowcase.store/docs](https://mifshowcas
 
 ## What's inside
 
-<p align="center"><img src="assets/readme/cards_stats.png" alt="893 pages in the screen PDF, for MifBridge 1.4.0. 56 chapters: the method, five editors, a reference. 77 figures: diagrams and editor screenshots. Free to read and share, under CC BY-NC-ND 4.0." width="100%"></p>
+<p align="center"><img src="assets/readme/cards_stats.png" alt="974 pages in the screen PDF, update 2. 56 chapters: the method, five editors, a reference. 77 figures: diagrams and editor screenshots. Free to read and share, under CC BY-NC-ND 4.0." width="100%"></p>
 
 One book in seven parts. Each editor's part stands on its own after Part I.
 
 | Part | What it covers | Pages |
 |---|---|---|
-| **I. The Method** | How an agent drives an editor, keeping a session's cost down, and the rules that save you | 139 |
-| **II. Roblox** | A first game start to finish, economy and saves, exploits and how to close them, looks, several agents at once, publishing, five case studies. Needs MifBridge 1.5 | 122 |
-| **III. Blender** | Modeling, materials and baking, rigging, animation, lights, geometry nodes, physics, rendering, export, and assets for a game you can only mod | 115 |
+| **I. The Method** | How an agent drives an editor, keeping a session's cost down, and the rules that save you | 141 |
+| **II. Roblox** | A first game start to finish, economy and saves, exploits and how to close them, looks, several agents at once, publishing, five case studies. Needs MifBridge 1.5 | 121 |
+| **III. Blender** | Modeling, materials and baking, rigging, animation, lights, geometry nodes, physics, rendering, rendering on a second machine, export, 3D printing, and assets for a game you can only mod. Covers every tool of the free MifBlender 1.5.1 | 190 |
 | **IV. Unreal Engine** | Actors and levels, Blueprints, materials, Niagara, Sequencer, landscape, audio, animation, StateTree, cooked projects and `_P` paks, engine versions, when the editor dies | 150 |
 | **V. Unity** | Scenes and GameObjects, components, prefabs, materials and shaders, scripts, assets, play mode and tests, builds, version support | 100 |
-| **VI. UEFN** | Two servers in one editor, the island's level, devices, Verse, assets from Blender, sessions, checks, upload and cook, publishing | 86 |
-| **VII. Reference** | Every engine's version tables, the glossary, the checklists, the guided prompts and the index | 154 |
+| **VI. UEFN** | Two servers in one editor, the island's level, devices, Verse, assets from Blender, sessions, checks, upload and cook, publishing | 85 |
+| **VII. Reference** | Every engine's version tables, the glossary, the checklists, the guided prompts and the index | 159 |
 
 <p align="center"><img src="assets/readme/divider_pages.png" alt="03 Inside the pages" width="100%"></p>
 
