@@ -8,6 +8,7 @@
   <img alt="PDF, EPUB and an AI edition" src="https://img.shields.io/badge/formats-PDF%20%7C%20EPUB%20%7C%20AI%20edition-7C4DEB?style=flat-square&labelColor=1a1038">
   <img alt="Free" src="https://img.shields.io/badge/price-free-7C4DEB?style=flat-square&labelColor=1a1038">
   <a href="LICENSE"><img alt="License: CC BY-NC-ND 4.0" src="https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-7C4DEB?style=flat-square&labelColor=1a1038"></a>
+  <a href="https://ccgather.com/leaderboard?u=mifsopo1"><img alt="CCgather: #9 worldwide, December 2026" src="https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 </p>
 
 <p align="center">
