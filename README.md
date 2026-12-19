@@ -92,7 +92,7 @@ number in it was measured on a named version.
 ### The tools it uses
 
 - [MifBlender](https://github.com/mifsopo1/MifBlender): the free Blender add-on and MCP server.
-- [MifBridge](https://mifshowcase.store/mifbridge): the editor bridge for Unreal Engine, UEFN, Blender and Unity, with
+- [MifBridge](https://mifshowcase.store/mifbridge?ref=book): the editor bridge for Unreal Engine, UEFN, Blender and Unity, with
   Roblox Studio coming in 1.5.
 
 Questions and corrections: [open an issue](../../issues).
