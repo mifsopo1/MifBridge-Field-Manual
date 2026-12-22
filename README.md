@@ -28,13 +28,18 @@ measured on.
 
 | | The MifBridge Field Manual |
 |---|---|
-| Edition | The 1.5 edition, December 2026, for MifBridge 1.5.3 and MifBlender 1.5.7 |
-| Length | 1,963 pages on screen, 1,859 in the print layout: 112 chapters in 14 parts, 3 appendices, 77 figures |
+| Edition | The 1.5 edition, version 1.5.1, December 2026, for MifBridge 1.5.3 and MifBlender 1.5.7 |
+| Length | 1,963 pages on screen, 1,860 in the print layout: 112 chapters in 14 parts, 3 appendices, 77 figures |
 | Editors | Unreal Engine, Blender (through the free MifBlender add-on), Unity, Roblox Studio and Godot |
 | Previews | UEFN, Defold, GameMaker, Phaser, PlayCanvas, Cocos Creator and Figma. Each part says what was run and what wasn't |
 | Formats | Screen PDF, print PDF, EPUB, and an AI edition in plain Markdown with `llms.txt` |
 | License | [CC BY-NC-ND 4.0](LICENSE): free to read and share unchanged with credit; not for sale, no edited versions |
-| Earlier edition | [v1.0](../../releases/tag/v1.0), November 2026, for MifBridge 1.4.0 and MifBlender 1.5.1 |
+| Earlier editions | [v1.5](../../releases/tag/v1.5), December 2026, before the chapter-number correction. [v1.0](../../releases/tag/v1.0), November 2026, for MifBridge 1.4.0 and MifBlender 1.5.1 |
+
+### Corrected in version 1.5.1
+
+Some chapter numbers in the checklists, in other tables, in a few sentences and in one diagram named the wrong chapter.
+They are corrected. A reader reported the fault. If you have v1.5, download this version instead.
 
 ### New in the 1.5 edition
 
@@ -58,7 +63,7 @@ All four files are on the [latest release](../../releases/latest):
 | File | What it is | Size |
 |---|---|---|
 | `Building_Games_With_AI_Agents.pdf` | The book to read on screen, dark pages, 1,963 pages | 61.1&nbsp;MB |
-| `Building_Games_With_AI_Agents_print.pdf` | The print layout, light pages, 1,859 pages | 58.9&nbsp;MB |
+| `Building_Games_With_AI_Agents_print.pdf` | The print layout, light pages, 1,860 pages | 58.9&nbsp;MB |
 | `Building_Games_With_AI_Agents.epub` | The EPUB, for e-readers | 11.1&nbsp;MB |
 | `mifbridge_field_manual_ai.zip` | The AI edition: the book as plain Markdown, one file per part (two for the Blender part and the reference), with `llms.txt` and `llms-full.txt`. Point your assistant at the part it needs instead of the whole book | 2.1&nbsp;MB |
 
